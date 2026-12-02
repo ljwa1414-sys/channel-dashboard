@@ -1,15 +1,15 @@
 breakdown,label,value
 age,13-17,9
-age,18-24,290
-age,25-34,1180
-age,35-44,1346
+age,18-24,295
+age,25-34,1178
+age,35-44,1341
 age,45-54,804
 age,55-64,212
-age,65+,105
-gender,F,684
-gender,M,1212
-gender,U,2050
-country,DE,3
+age,65+,100
+gender,F,682
+gender,M,1210
+gender,U,2047
+country,DE,4
 country,BD,1
 country,TW,4
 country,JP,3
@@ -25,7 +25,7 @@ country,US,5
 country,CA,53
 country,AE,1
 country,IN,3
-country,KR,3806
+country,KR,3797
 country,IR,2
 country,CN,43
 country,MY,1
@@ -37,27 +37,27 @@ country,PE,1
 country,PH,1
 country,VN,1
 country,NG,1
+country,NL,1
 country,LK,2
 city,"Jeju, Jeju-do",26
-city,"Wonju, Gangwon-do",29
-city,"Goheung, Jeollanam-do",24
-city,"Gwangju, Gwangju",62
+city,"Wonju, Gangwon-do",28
+city,"Goheung, Jeollanam-do",23
+city,"Gwangju, Gwangju",63
 city,"Yongin, Gyeonggi-do",97
 city,"Daegu, Daegu",168
 city,"Osan, Gyeonggi-do",60
-city,"Busan, Busan",204
+city,"Busan, Busan",203
 city,"Seoul, Seoul",847
-city,"Goyang, Gyeonggi-do",111
+city,"Goyang, Gyeonggi-do",112
 city,"Pohang, Gyeongsangbuk-do",23
 city,"Naju, Jeollanam-do",66
 city,"Geoje, Gyeongsangnam-do",26
 city,"Namyangju, Gyeonggi-do",44
 city,"Gimpo, Gyeonggi-do",29
 city,"Gumi, Gyeongsangbuk-do",37
-city,"Iksan, Jeollabuk-do",19
-city,"Sejong, Chungcheongbuk-do",26
+city,"Sejong, Chungcheongbuk-do",21
 city,"Hanam, Gyeonggi-do",27
-city,"Incheon, Incheon",253
+city,"Incheon, Incheon",249
 city,"Guri, Gyeonggi-do",29
 city,"Jangsu, Jeollabuk-do",21
 city,"Jeonju, Jeollabuk-do",41
@@ -68,18 +68,19 @@ city,"Ansan, Gyeonggi-do",42
 city,"Anyang, Gyeonggi-do",58
 city,"Changwon, Gyeongsangnam-do",72
 city,"Cheonan, Chungcheongnam-do",38
-city,"Cheongju, Chungcheongbuk-do",47
+city,"Cheongju, Chungcheongbuk-do",48
 city,"Bucheon, Gyeonggi-do",95
 city,"Suwon, Gyeonggi-do",105
 city,"Vancouver, British Columbia",43
 city,"Gwangju, Gyeonggi-do",23
 city,"Ulsan, Ulsan",64
-city,"Pyeongtaek, Gyeonggi-do",46
-city,"Gimhae, Gyeongsangnam-do",32
+city,"Pyeongtaek, Gyeonggi-do",47
 city,"Uijeongbu, Gyeonggi-do",32
+city,"Gimhae, Gyeongsangnam-do",32
 city,"Seongnam, Gyeonggi-do",88
 city,"Gunpo, Gyeonggi-do",29
 city,"Siheung, Gyeonggi-do",40
-city,"Gwangmyeong, Gyeonggi-do",30
+city,"Gwangmyeong, Gyeonggi-do",29
+city,"Gongju, Chungcheongnam-do",19
 city,"Chungju, Chungcheongbuk-do",19
 city,"Paju, Gyeonggi-do",29
