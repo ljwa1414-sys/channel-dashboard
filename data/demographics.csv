@@ -1,14 +1,14 @@
 breakdown,label,value
 age,13-17,9
 age,18-24,295
-age,25-34,1178
-age,35-44,1341
-age,45-54,804
+age,25-34,1182
+age,35-44,1350
+age,45-54,806
 age,55-64,212
 age,65+,100
-gender,F,682
-gender,M,1210
-gender,U,2047
+gender,F,683
+gender,M,1227
+gender,U,2044
 country,DE,4
 country,BD,1
 country,TW,4
@@ -25,7 +25,7 @@ country,US,5
 country,CA,53
 country,AE,1
 country,IN,3
-country,KR,3797
+country,KR,3812
 country,IR,2
 country,CN,43
 country,MY,1
@@ -34,53 +34,53 @@ country,AR,1
 country,CU,1
 country,AU,1
 country,PE,1
-country,PH,1
 country,VN,1
+country,PH,1
 country,NG,1
 country,NL,1
 country,LK,2
-city,"Jeju, Jeju-do",26
+city,"Jeju, Jeju-do",28
 city,"Wonju, Gangwon-do",28
-city,"Goheung, Jeollanam-do",23
-city,"Gwangju, Gwangju",63
-city,"Yongin, Gyeonggi-do",97
-city,"Daegu, Daegu",168
-city,"Osan, Gyeonggi-do",60
-city,"Busan, Busan",203
-city,"Seoul, Seoul",847
-city,"Goyang, Gyeonggi-do",112
+city,"Goheung, Jeollanam-do",21
+city,"Gwangju, Gwangju",64
+city,"Yongin, Gyeonggi-do",100
+city,"Daegu, Daegu",172
+city,"Osan, Gyeonggi-do",59
+city,"Busan, Busan",202
+city,"Seoul, Seoul",846
+city,"Goyang, Gyeonggi-do",113
 city,"Pohang, Gyeongsangbuk-do",23
 city,"Naju, Jeollanam-do",66
-city,"Geoje, Gyeongsangnam-do",26
-city,"Namyangju, Gyeonggi-do",44
-city,"Gimpo, Gyeonggi-do",29
+city,"Geoje, Gyeongsangnam-do",25
+city,"Namyangju, Gyeonggi-do",42
+city,"Gimpo, Gyeonggi-do",30
 city,"Gumi, Gyeongsangbuk-do",37
+city,"Iksan, Jeollabuk-do",21
 city,"Sejong, Chungcheongbuk-do",21
-city,"Hanam, Gyeonggi-do",27
-city,"Incheon, Incheon",249
+city,"Hanam, Gyeonggi-do",28
+city,"Incheon, Incheon",247
 city,"Guri, Gyeonggi-do",29
 city,"Jangsu, Jeollabuk-do",21
 city,"Jeonju, Jeollabuk-do",41
-city,"Hwaseong, Gyeonggi-do",61
-city,"Yangsan, Gyeongsangnam-do",25
-city,"Daejeon, Daejeon",136
-city,"Ansan, Gyeonggi-do",42
-city,"Anyang, Gyeonggi-do",58
-city,"Changwon, Gyeongsangnam-do",72
+city,"Hwaseong, Gyeonggi-do",64
+city,"Yangsan, Gyeongsangnam-do",24
+city,"Daejeon, Daejeon",137
+city,"Ansan, Gyeonggi-do",43
+city,"Anyang, Gyeonggi-do",55
+city,"Changwon, Gyeongsangnam-do",74
 city,"Cheonan, Chungcheongnam-do",38
-city,"Cheongju, Chungcheongbuk-do",48
-city,"Bucheon, Gyeonggi-do",95
-city,"Suwon, Gyeonggi-do",105
+city,"Cheongju, Chungcheongbuk-do",47
+city,"Bucheon, Gyeonggi-do",97
+city,"Suwon, Gyeonggi-do",108
 city,"Vancouver, British Columbia",43
-city,"Gwangju, Gyeonggi-do",23
+city,"Gwangju, Gyeonggi-do",21
 city,"Ulsan, Ulsan",64
-city,"Pyeongtaek, Gyeonggi-do",47
-city,"Uijeongbu, Gyeonggi-do",32
-city,"Gimhae, Gyeongsangnam-do",32
-city,"Seongnam, Gyeonggi-do",88
-city,"Gunpo, Gyeonggi-do",29
+city,"Pyeongtaek, Gyeonggi-do",44
+city,"Uijeongbu, Gyeonggi-do",33
+city,"Gimhae, Gyeongsangnam-do",33
+city,"Seongnam, Gyeonggi-do",87
+city,"Gunpo, Gyeonggi-do",30
 city,"Siheung, Gyeonggi-do",40
 city,"Gwangmyeong, Gyeonggi-do",29
-city,"Gongju, Chungcheongnam-do",19
-city,"Chungju, Chungcheongbuk-do",19
-city,"Paju, Gyeonggi-do",29
+city,"Chungju, Chungcheongbuk-do",20
+city,"Paju, Gyeonggi-do",30
