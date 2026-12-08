@@ -213,7 +213,7 @@
   <div class="card">
     <div class="toolbar">
       <h3 style="margin:0;flex:1">콘텐츠별 성과 랭킹</h3>
-      <span class="sub">헤더를 클릭해 정렬 · 공유 열은 IG 리그램 포함 · 2025.07 이후 게시물</span>
+      <span class="sub">헤더를 클릭해 정렬 · 공유 열은 IG 리그램 포함 · 인스타 전체 게시물 / 유튜브 2025.07 이후</span>
     </div>
     <div style="overflow-x:auto">
       <table id="rankTable">
@@ -438,8 +438,8 @@ const fmt=n=>Number(n).toLocaleString('ko-KR');
 const PCOLOR={instagram:'#a855f7',youtube:'#ff3b30'}; // IG 보라 · YT 빨강 (색맹 대비 검증)
 const PDASH ={instagram:[],youtube:[7,4]};             // YT는 점선으로 추가 구분
 const PLABEL={instagram:'IG',youtube:'YT'};
-const CONTENT_CUTOFF='2025-07-01';   // 이 날짜 이전 게시물은 랭킹·차트에서 제외
-function contentFor(plats){return CONTENT.filter(c=>plats.includes(c.platform)&&(''+c.date)>=CONTENT_CUTOFF);}
+const CONTENT_CUTOFF='2025-07-01';   // 유튜브만: 이 날짜 이전 영상은 랭킹·차트에서 제외 (인스타는 전체 게시물 표시)
+function contentFor(plats){return CONTENT.filter(c=>plats.includes(c.platform)&&(c.platform==='instagram'||(''+c.date)>=CONTENT_CUTOFF));}
 
 function filterDailyByRange(rows){
   if(range==='all') return rows;
