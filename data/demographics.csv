@@ -1,14 +1,14 @@
 breakdown,label,value
 age,13-17,10
-age,18-24,289
-age,25-34,1198
-age,35-44,1431
-age,45-54,825
+age,18-24,287
+age,25-34,1201
+age,35-44,1427
+age,45-54,827
 age,55-64,213
 age,65+,101
 gender,F,692
-gender,M,1325
-gender,U,2050
+gender,M,1321
+gender,U,2053
 country,DE,4
 country,BD,1
 country,TW,4
@@ -27,59 +27,59 @@ country,AE,1
 country,IN,4
 country,KR,3921
 country,IR,2
-country,CN,45
+country,CN,44
 country,MY,1
 country,KZ,2
 country,AR,1
 country,CU,1
 country,AU,1
 country,PE,1
-country,PH,1
 country,VN,1
+country,PH,1
 country,NG,1
 country,LK,2
-city,"Jeju, Jeju-do",31
+city,"Jeju, Jeju-do",33
 city,"Wonju, Gangwon-do",28
 city,"Gwangju, Gwangju",67
 city,"Yongin, Gyeonggi-do",103
-city,"Daegu, Daegu",170
-city,"Osan, Gyeonggi-do",55
-city,"Busan, Busan",212
-city,"Seoul, Seoul",868
+city,"Daegu, Daegu",169
+city,"Osan, Gyeonggi-do",56
+city,"Busan, Busan",209
+city,"Seoul, Seoul",869
 city,"Yangju, Gyeonggi-do",19
-city,"Goyang, Gyeonggi-do",115
+city,"Goyang, Gyeonggi-do",116
 city,"Pohang, Gyeongsangbuk-do",25
-city,"Naju, Jeollanam-do",67
+city,"Naju, Jeollanam-do",68
 city,"Geoje, Gyeongsangnam-do",27
-city,"Namyangju, Gyeonggi-do",43
-city,"Gimpo, Gyeonggi-do",33
+city,"Namyangju, Gyeonggi-do",42
+city,"Gimpo, Gyeonggi-do",32
 city,"Gumi, Gyeongsangbuk-do",35
 city,"Sejong, Chungcheongbuk-do",25
 city,"Hanam, Gyeonggi-do",29
-city,"Incheon, Incheon",267
-city,"Guri, Gyeonggi-do",29
+city,"Incheon, Incheon",268
+city,"Guri, Gyeonggi-do",30
 city,"Jangsu, Jeollabuk-do",21
-city,"Jeonju, Jeollabuk-do",40
-city,"Hwaseong, Gyeonggi-do",70
+city,"Jeonju, Jeollabuk-do",39
+city,"Hwaseong, Gyeonggi-do",71
 city,"Yangsan, Gyeongsangnam-do",24
-city,"Daejeon, Daejeon",139
+city,"Daejeon, Daejeon",138
 city,"Ansan, Gyeonggi-do",42
-city,"Anyang, Gyeonggi-do",56
-city,"Changwon, Gyeongsangnam-do",76
+city,"Anyang, Gyeonggi-do",57
+city,"Changwon, Gyeongsangnam-do",75
 city,"Cheonan, Chungcheongnam-do",42
 city,"Cheongju, Chungcheongbuk-do",46
-city,"Bucheon, Gyeonggi-do",93
+city,"Bucheon, Gyeonggi-do",92
 city,"Suwon, Gyeonggi-do",114
 city,"Vancouver, British Columbia",42
-city,"Gwangju, Gyeonggi-do",22
+city,"Gwangju, Gyeonggi-do",23
 city,"Ulsan, Ulsan",68
 city,"Pyeongtaek, Gyeonggi-do",52
 city,"Uijeongbu, Gyeonggi-do",30
 city,"Gimhae, Gyeongsangnam-do",33
-city,"Seongnam, Gyeonggi-do",99
+city,"Seongnam, Gyeonggi-do",101
 city,"Gunpo, Gyeonggi-do",32
-city,"Siheung, Gyeonggi-do",42
-city,"Gwangmyeong, Gyeonggi-do",32
+city,"Siheung, Gyeonggi-do",41
+city,"Gwangmyeong, Gyeonggi-do",33
 city,"Gongju, Chungcheongnam-do",18
 city,"Chungju, Chungcheongbuk-do",21
-city,"Paju, Gyeonggi-do",36
+city,"Paju, Gyeonggi-do",34
