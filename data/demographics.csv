@@ -1,14 +1,14 @@
 breakdown,label,value
 age,13-17,11
-age,18-24,282
-age,25-34,1201
-age,35-44,1424
+age,18-24,284
+age,25-34,1200
+age,35-44,1425
 age,45-54,826
-age,55-64,214
+age,55-64,213
 age,65+,101
-gender,F,689
-gender,M,1320
-gender,U,2050
+gender,F,688
+gender,M,1327
+gender,U,2045
 country,DE,4
 country,BD,1
 country,RU,1
@@ -19,14 +19,13 @@ country,SA,1
 country,BR,1
 country,MA,1
 country,SG,2
-country,GB,1
 country,ID,3
 country,KH,1
 country,US,5
 country,CA,53
 country,AE,1
 country,IN,4
-country,KR,3912
+country,KR,3914
 country,IR,2
 country,CN,45
 country,MY,1
@@ -35,8 +34,8 @@ country,AR,1
 country,CU,1
 country,AU,1
 country,PE,1
-country,PH,1
 country,VN,1
+country,PH,1
 country,NG,1
 country,LK,2
 city,"Jeju, Jeju-do",32
@@ -54,7 +53,7 @@ city,"Naju, Jeollanam-do",68
 city,"Geoje, Gyeongsangnam-do",27
 city,"Namyangju, Gyeonggi-do",41
 city,"Gimpo, Gyeonggi-do",31
-city,"Gumi, Gyeongsangbuk-do",35
+city,"Gumi, Gyeongsangbuk-do",34
 city,"Sejong, Chungcheongbuk-do",25
 city,"Hanam, Gyeonggi-do",29
 city,"Incheon, Incheon",272
@@ -74,7 +73,7 @@ city,"Suwon, Gyeonggi-do",113
 city,"Vancouver, British Columbia",42
 city,"Gwangju, Gyeonggi-do",23
 city,"Ulsan, Ulsan",64
-city,"Pyeongtaek, Gyeonggi-do",49
+city,"Pyeongtaek, Gyeonggi-do",50
 city,"Uijeongbu, Gyeonggi-do",29
 city,"Gimhae, Gyeongsangnam-do",33
 city,"Seongnam, Gyeonggi-do",101
@@ -83,4 +82,4 @@ city,"Siheung, Gyeonggi-do",41
 city,"Gwangmyeong, Gyeonggi-do",33
 city,"Gongju, Chungcheongnam-do",19
 city,"Chungju, Chungcheongbuk-do",19
-city,"Paju, Gyeonggi-do",33
+city,"Paju, Gyeonggi-do",34
