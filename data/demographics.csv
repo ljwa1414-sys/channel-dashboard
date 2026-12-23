@@ -1,13 +1,13 @@
 breakdown,label,value
 age,13-17,11
-age,18-24,297
-age,25-34,1198
-age,35-44,1426
+age,18-24,298
+age,25-34,1197
+age,35-44,1427
 age,45-54,829
 age,55-64,208
 age,65+,103
 gender,F,692
-gender,M,1339
+gender,M,1340
 gender,U,2041
 country,DE,4
 country,BD,1
@@ -26,7 +26,7 @@ country,US,6
 country,CA,53
 country,AE,1
 country,IN,4
-country,KR,3926
+country,KR,3927
 country,IR,2
 country,CN,44
 country,MY,1
@@ -42,11 +42,11 @@ city,"Chuncheon, Gangwon-do",18
 city,"Jeju, Jeju-do",29
 city,"Wonju, Gangwon-do",28
 city,"Gwangju, Gwangju",67
-city,"Yongin, Gyeonggi-do",103
-city,"Daegu, Daegu",169
+city,"Yongin, Gyeonggi-do",102
+city,"Daegu, Daegu",170
 city,"Osan, Gyeonggi-do",60
-city,"Busan, Busan",207
-city,"Seoul, Seoul",872
+city,"Busan, Busan",208
+city,"Seoul, Seoul",871
 city,"Goyang, Gyeonggi-do",115
 city,"Pohang, Gyeongsangbuk-do",26
 city,"Naju, Jeollanam-do",68
@@ -57,12 +57,12 @@ city,"Gumi, Gyeongsangbuk-do",35
 city,"Iksan, Jeollabuk-do",18
 city,"Sejong, Chungcheongbuk-do",23
 city,"Hanam, Gyeonggi-do",30
-city,"Incheon, Incheon",263
+city,"Incheon, Incheon",265
 city,"Guri, Gyeonggi-do",30
 city,"Jeonju, Jeollabuk-do",43
 city,"Hwaseong, Gyeonggi-do",68
 city,"Yangsan, Gyeongsangnam-do",24
-city,"Daejeon, Daejeon",137
+city,"Daejeon, Daejeon",136
 city,"Ansan, Gyeonggi-do",37
 city,"Anyang, Gyeonggi-do",57
 city,"Changwon, Gyeongsangnam-do",76
