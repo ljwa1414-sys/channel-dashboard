@@ -122,6 +122,22 @@
   .dropzone b{color:var(--text)}
   .legend-note{color:var(--muted);font-size:12px;margin-top:10px}
   .toolbar{display:flex;gap:8px;align-items:center;margin-bottom:12px;flex-wrap:wrap}
+  /* ---- 목표 달성률 (최상단) ---- */
+  .goal-card{margin-bottom:22px}
+  .goal-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+  .goal-head h3{margin:0;font-size:15px;font-weight:700}
+  .goal-head span{color:var(--muted);font-size:12px}
+  .goal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 40px}
+  .goal-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .goal-name{font-size:13px;color:var(--muted);margin-bottom:5px;display:flex;align-items:center;gap:7px}
+  .goal-name i{width:9px;height:9px;border-radius:50%}
+  .goal-num{font-size:24px;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
+  .goal-num small{font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0}
+  .goal-pct{font-size:30px;font-weight:800;letter-spacing:-.8px;line-height:1;white-space:nowrap}
+  .goal-bar{height:12px;border-radius:6px;overflow:hidden}
+  .goal-bar i{display:block;height:100%;border-radius:6px}
+  .goal-foot{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-top:9px;font-size:12px;color:var(--muted)}
+  .goal-foot b{color:var(--text);font-weight:600}
   /* ---- 상단 탭 ---- */
   .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);padding:0 28px;background:var(--bg)}
   .tabs button{background:transparent;border:0;border-bottom:2px solid transparent;border-radius:0;
@@ -178,6 +194,8 @@
 </nav>
 
 <main>
+  <div class="card goal-card" id="goalCard"></div>
+
   <div class="dropzone">
     <div>🗂️ <b>실제 데이터 연결</b> — 양식에 맞춘 CSV를 올리면 샘플이 교체됩니다.</div>
     <label class="file">일별 지표 CSV<input type="file" id="dailyFile" accept=".csv" hidden></label>
@@ -466,6 +484,35 @@ const totalViews=c=>(+c.views||0)+adViews(c);
 // 표기: 광고 집행 건은 "총조회수(오가닉)"
 const viewsHtml=c=>adOf(c)?`${fmt(totalViews(c))}<span class="vsub">(${fmt(c.views)})</span>`:fmt(c.views);
 const adBadge=c=>adOf(c)?'<span class="badge b-ad">📢 광고 집행</span>':'';
+
+/* ---------- 연간 목표 달성률 ----------
+   목표가 바뀌면 아래 숫자만 수정하면 된다. 달성률 = 현재 ÷ 목표 (기간 필터와 무관, 항상 최신값) */
+const GOALS={year:2027, instagram:8136, youtube:9000};
+const GOAL_NAME={instagram:'인스타그램 팔로워',youtube:'유튜브 구독자'};
+function renderGoals(){
+  const plats=platform==='all'?['instagram','youtube']:[platform];
+  const items=plats.map(p=>{
+    const last=DAILY.filter(r=>r.platform===p&&+r.audience>0).reduce((m,r)=>!m||r.date>m.date?r:m,null);
+    if(!last) return '';
+    const now=+last.audience, goal=GOALS[p], left=goal-now, pct=now/goal*100;
+    const pctTxt=(left>0?Math.min(99.9,Math.floor(pct*10)/10):pct).toFixed(1);   // 미달 상태에서 100%로 반올림되지 않게
+    const months=(new Date(GOALS.year+'-12-31')-new Date(last.date))/864e5/30.44;
+    const need=left<=0?'':months>=1?`${GOALS.year}년 말까지 월평균 <b>+${fmt(Math.ceil(left/months))}명</b> 필요`:months>=0?'목표 기한 1개월 미만':'목표 기한 종료';
+    return `<div>
+      <div class="goal-top">
+        <div>
+          <div class="goal-name"><i style="background:${PCOLOR[p]}"></i>${GOAL_NAME[p]}</div>
+          <div class="goal-num">${fmt(now)} <small>/ 목표 ${fmt(goal)}명</small></div>
+        </div>
+        <div class="goal-pct">${pctTxt}%</div>
+      </div>
+      <div class="goal-bar" role="meter" aria-label="${GOAL_NAME[p]} 목표 달성률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.min(100,pctTxt)}"
+        title="${GOAL_NAME[p]} ${fmt(now)}명 / ${fmt(goal)}명 (${pctTxt}%) · ${last.date} 기준" style="background:${PCOLOR[p]}2e"><i style="width:${Math.min(100,pct)}%;background:${PCOLOR[p]}"></i></div>
+      <div class="goal-foot"><span>${left>0?`목표까지 <b>${fmt(left)}명</b>`:`✅ <b>목표 달성</b>${left<0?` (+${fmt(-left)}명)`:''}`}</span><span>${need}</span></div>
+    </div>`;
+  }).join('');
+  document.getElementById('goalCard').innerHTML=`<div class="goal-head"><h3>🎯 ${GOALS.year}년 목표 달성률</h3><span>현재 ÷ 목표 · 최신 수집값 기준</span></div><div class="goal-grid">${items}</div>`;
+}
 
 /* ---------- KPI ---------- */
 function renderKPIs(){
@@ -879,7 +926,7 @@ function renderRefView(){renderRefAccounts();renderRefContent();}
 /* ---------- 렌더 ---------- */
 let view='overview';
 function renderAll(){
-  if(view==='overview'){renderKPIs();renderCharts();renderTable();}
+  if(view==='overview'){renderGoals();renderKPIs();renderCharts();renderTable();}
   else if(view==='detail'){renderDetailView();}
   else if(view==='refyt'){renderRefYtView();}
   else{renderRefView();}
@@ -899,6 +946,7 @@ document.getElementById('tabNav').addEventListener('click',e=>{
   document.getElementById('rangeSel').style.display    = showHeader?'':'none';
   document.getElementById('platformSeg').style.display = showHeader?'':'none';
   document.querySelector('.dropzone').style.display    = showHeader?'':'none';
+  document.getElementById('goalCard').style.display    = showHeader?'':'none';
   renderAll();
 });
 document.getElementById('plist').addEventListener('click',e=>{
